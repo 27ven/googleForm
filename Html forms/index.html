@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    </head>
+    <body>
+    <h1>Registration Form</h1>
+<form action="#" method="POST">
+    <!--Full Name -->
+    <div>
+        <label for="fullname">Full Name:</label>
+        <input
+        type="text"
+        id="fullname"
+        name="fullname"
+        placeholder="Enter your full name"
+        required>
+    </div>
+    <br>
+    <!--Email -->
+    <div>
+        <label for="email">Email:</label>
+        <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email address"
+        required>
+    </div>
+    <br>
+    <!--Password -->
+    <div>
+        <label for="password">Password:</label>
+        <input
+        type="password"
+        id="password"
+        name="password"
+        required>
+    </div>
+    <br>
+    <!--Confirm Password -->
+    <div>
+        <label for="confirm password">Confirm Password</label>
+        <input
+        type="password"
+        id="confirm-password"
+        name="confirm_password"
+        required>
+    </div>
+    <br>
+    <!--Age -->
+    <div>
+        <label for="age">Age:</label>
+        <input
+        type="number"
+        id="age"
+        name="age">
+    </div>
+    <br>
+    <!--Date of Birth -->
+    <div>
+        <label for="dob">Date of Birth:</label>
+        <input
+        type="date"
+        id="dob"
+        name="dob">
+    </div>
+    <br>
+    <!--Preferred Contact Method -->
+      <fieldset>
+        <legend>Preferred Contact Method</legend>
+        <input
+        type="radio"
+        id="contact-email"
+        name="contact_method"
+        value="email">
+        <label for="contact-email">Email</label>
+        <input
+        type="radio"
+        id="contact-phone"
+        name="contact_method"
+        value="phone">
+        <label for="contact-phone">Phone</label>
+      </fieldset>
+      <br>
+      <!--Country -->
+       <div>
+        <label for="country">Country:</label>
+         <select id="country" name="country">
+             <option value="">--Select a Country--</option>
+             <option value="nigeria">Nigeria</option>
+             <option value="ghana">Ghana</option>
+             <option value="kenya">Kenya</option>
+             <option value="usa">USA</option>
+             <option Value="uk">UK</option>
+             <option value="france">FRANCE</option>
+         </select>
+       </div>
+       <br>
+
+       <!--About Yourself-->
+       <div>
+        <label for="about">Tell us about yourself</label><br>
+        <textarea
+        id="about"
+        name="about"
+        rows="5"
+        cols="40"
+         placeholder="Write something about yourself"></textarea>
+       </div>
+       <br>
+       
+       <!--Terms and Conditions-->
+       <div>
+        <input
+        type="checkbox"
+        id="terms"
+        name="terms"
+        required>
+        <label for="terms">I agree to the terms and conditions</label>
+       </div>
+       <br>
+       <!--Submit Button-->
+       <button type="submit">Sign up</button>
+       
+</form>
+
+    </body>    
+</html>
